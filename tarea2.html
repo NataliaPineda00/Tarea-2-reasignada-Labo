@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Control de Turnos para Atención en Laboratorio</title>
+    <link rel="stylesheet" href="css/stylelabo.css">
+
+    <h1>Control de Turnos para Atención en Laboratorio</h1>
+
+    <input type="text" id="nombre" placeholder="Nombre del estudiante">
+
+    <br><br>
+
+    <button onclick="agregarFinal()">Agregar al final</button>
+    <button onclick="agregarInicio()">Agregar prioritario</button>
+    <button onclick="atenderTurno()">Atender primer estudiante</button>
+    <button onclick="cancelarUltimo()">Cancelar último turno</button>
+    <button onclick="mostrarCantidad()">Cantidad de turnos</button>
+
+    <h2>Estudiantes en espera</h2>
+    <div id="lista"></div>
+
+    <script src="script/labo.js"></script>
+</head>
+<body>
